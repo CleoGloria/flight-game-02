@@ -1,5 +1,7 @@
 # FIREBREAK — Scoop. Drop. Save the Pines.
 
+[![make.fun · best-flight-game-20261220-1200](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200) [![rank](https://make.fun/badge/best-flight-game-20261220-1200/CleoGloria/flight-game-02/rank.svg)](https://make.fun/bounty/best-flight-game-20261220-1200) [![reward](https://make.fun/badge/best-flight-game-20261220-1200/CleoGloria/flight-game-02/reward.svg)](https://make.fun/bounty/best-flight-game-20261220-1200)
+
 A water-bomber flight game for the make.fun bounty
 best-flight-game-20261220-1200 ("Make the best flight game", $100):
 https://make.fun/bounty/best-flight-game-20261220-1200
